@@ -1,0 +1,67 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  font-family: "Poppins", sans-serif;
+}
+/* common */
+.container {
+  /* độ rộng lớn nhất: max-width */
+  max-width: 1110px;
+  margin: 0 auto;
+  /* 100% toàn bộ màn hình */
+  width: calc(100%-48px);
+}
+/* bỏ gạch chân: text-decoration: none */
+a {
+  text-decoration: none;
+}
+button {
+  font-size: inherit;
+  font-family: inherit;
+}
+.btn {
+  padding: 10px 20px;
+  border: none;
+  background: #0f1b4c;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 10px;
+  cursor: pointer;
+}
+/* header */
+.header {
+  background-color: #e6f0ff;
+  padding-top: 38px;
+  padding-bottom: 38px;
+}
+.header_inner {
+  display: flex;
+  align-items: center;
+}
+.navigation {
+  margin-left: 40px;
+}
+.navbar_list {
+  display: flex;
+}
+.navbar_link {
+  display: inline-block;
+  padding: 10px 14px;
+  color: #4f5361;
+  font-size: 14px;
+  font-weight: 500;
+}
+/* margin-left: auto; để cách xa nhất có thể */
+.actions {
+  display: flex;
+  margin-left: auto;
+  align-items: center;
+  gap: 18px;
+}
+.actions a {
+  color: #0f1b4c;
+  font-size: 14px;
+  font-weight: 500;
+}
